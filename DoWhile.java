@@ -1,0 +1,21 @@
+import java.util.Scanner;
+public class DoWhile {
+    public static void main(String[] args) {
+        int choice = 0;
+        int number1,number2;
+        number1=5;
+        number2=10;
+        do{
+            IO.println("1. Add");
+            IO.println("2. Multiply");
+            IO.println("3. Subtract");
+            IO.println("0. Exit");
+            IO.println("Enter (0-3):");
+            choice = sc.nextInt();
+            if(choice==1){
+                IO.println(number1+"+"+number2+"="+(number1+number2));
+            }
+
+        } while(choice !=0);
+    }
+}
